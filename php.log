@@ -1,0 +1,79 @@
+[Fri Jan 23 16:04:40 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Fri Jan 23 16:05:19 2026] [::1]:53932 Accepted
+[Fri Jan 23 16:05:19 2026] [::1]:53932 [200]: GET /index.php
+[Fri Jan 23 16:05:19 2026] [::1]:53932 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53946 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53962 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53946 [200]: GET /styl.css
+[Fri Jan 23 16:05:20 2026] [::1]:53962 [200]: GET /logo.png
+[Fri Jan 23 16:05:20 2026] [::1]:53946 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53962 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53966 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53966 [200]: GET /rysy.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:53966 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53972 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53972 [200]: GET /tarnica.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:53972 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53978 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53978 [200]: GET /lackowa.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:53978 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53984 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53984 [200]: GET /gora.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:53984 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53986 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53994 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:54000 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:54014 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:53986 [200]: GET /wysoka.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:53994 [200]: GET /mogielica.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:53986 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:53994 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:54000 [200]: GET /turbacz.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:54000 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:54014 [200]: GET /babiagora.jpg
+[Fri Jan 23 16:05:20 2026] [::1]:54014 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:54024 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:54036 Accepted
+[Fri Jan 23 16:05:20 2026] [::1]:54024 [200]: GET /czcionka/lato-bold.woff2
+[Fri Jan 23 16:05:20 2026] [::1]:54036 [200]: GET /czcionka/lato-regular.woff2
+[Fri Jan 23 16:05:20 2026] [::1]:54024 Closing
+[Fri Jan 23 16:05:20 2026] [::1]:54036 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54044 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54044 [200]: GET /szczyty.php?id=1
+[Fri Jan 23 16:05:21 2026] [::1]:54044 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54058 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54068 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54080 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54058 [200]: GET /styl.css
+[Fri Jan 23 16:05:21 2026] [::1]:54068 [200]: GET /logo.png
+[Fri Jan 23 16:05:21 2026] [::1]:54080 [200]: GET /rysy.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54058 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54068 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54080 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54086 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54092 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54086 [200]: GET /tarnica.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54092 [200]: GET /lackowa.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54086 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54092 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54102 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54108 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54112 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54116 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54102 [200]: GET /gora.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54108 [200]: GET /wysoka.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54112 [200]: GET /mogielica.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54116 [200]: GET /turbacz.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54102 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54108 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54112 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54116 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54128 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54128 [200]: GET /babiagora.jpg
+[Fri Jan 23 16:05:21 2026] [::1]:54128 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54130 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54132 Accepted
+[Fri Jan 23 16:05:21 2026] [::1]:54130 [200]: GET /czcionka/lato-bold.woff2
+[Fri Jan 23 16:05:21 2026] [::1]:54132 [200]: GET /czcionka/lato-regular.woff2
+[Fri Jan 23 16:05:21 2026] [::1]:54130 Closing
+[Fri Jan 23 16:05:21 2026] [::1]:54132 Closing
