@@ -12,26 +12,26 @@
     <header>
         <h1>Korona Gór Polskich</h1>
     </header>
-    <section>
-        <?php
-            $conn = mysqli_connect('localhost', 'root', '', 'korona');
-            $q2 = "SELECT plik, nazwa FROM szczyty LIMIT 10";
-            $res2 = mysqli_query($conn, $q2);
-            while($row = mysqli_fetch_array($res2)) {
-                echo '<img src="'.$row['plik'].'" alt="'.$row['nazwa'].'" class="miniatury">';
-            }
-        ?>
-    </section>
     <main>
         <?php
+            $conn = mysqli_connect('localhost', 'root', '', 'korona');
             $q1 = "SELECT id, nazwa FROM szczyty ORDER BY wysokosc DESC";
             $res1 = mysqli_query($conn, $q1);
             while($row = mysqli_fetch_array($res1)) {
                 echo '<span><a href="szczyty.php?id='.$row['id'].'">'.$row['nazwa'].'</a></span>';
             }
-            mysqli_close($conn);
         ?>
     </main>
+    <section>
+        <?php
+            $q2 = "SELECT plik, nazwa FROM szczyty LIMIT 10";
+            $res2 = mysqli_query($conn, $q2);
+            while($row = mysqli_fetch_array($res2)) {
+                echo '<img src="'.$row['plik'].'" alt="'.$row['nazwa'].'" class="miniatury">';
+            }
+            mysqli_close($conn);
+        ?>
+    </section>
     <footer>
         <h3>Kontakt</h3>
         <ul>
